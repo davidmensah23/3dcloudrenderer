@@ -34,5 +34,6 @@ Direct Colab link to share with students:
 
 ## Good to Know
 - **Disconnect / Timeout Safe:** Animation frames save one-by-one to Google Drive (`frame_0001.png`, `frame_0002.png`, ...). If Colab disconnects halfway through, re-run the cells and it automatically skips already-rendered frames and picks up where it left off.
+- **Multiple Cameras:** In **Step 2**, choose `Active Camera Only`, `All Cameras in Scene` (renders each camera to its own image/MP4), or `Specific Camera (by Name)` and enter the camera name (if mistyped or missing, Step 4 lists all cameras found in your scene).
 - **Custom Frame Ranges:** Leave `use_scene_frame_range` checked to use the frame/range saved inside your `.blend`, or uncheck it to render specific frames.
 - **For Maya Students (Future Workaround):** Autodesk Maya cannot run directly on free Colab due to licensing, so Maya students can export scenes via **USD / Alembic / FBX** into Blender to render with Cycles on Colab.
