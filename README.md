@@ -27,13 +27,13 @@ Direct Colab link to share with students:
 
 ### 4. Choose Settings & Render
 - Run **Step 1** to connect your Google Drive and verify the GPU.
-- In **Step 2**, pick your **Blender version** (`5.2`, `4.5`, `4.2`, or `3.6`), leave `blend_filename` as `AUTO` (it automatically picks the newest file in `MyDrive/BlenderRender`), choose **Still Image** or **Animation**, and select a quality preset.
+- Run **Step 2** to open the interactive settings form—dropdowns dynamically show only the fields you need (e.g., choosing **Still Image** hides animation range/MP4 options, and **Active Camera Only** hides the camera name box).
 - Run **Step 3** (installs Blender) and **Step 4** (renders and saves straight to `My Drive / BlenderRender / outputs / <your_project>/`).
 
 ---
 
 ## Good to Know
 - **Disconnect / Timeout Safe:** Animation frames save one-by-one to Google Drive (`frame_0001.png`, `frame_0002.png`, ...). If Colab disconnects halfway through, re-run the cells and it automatically skips already-rendered frames and picks up where it left off.
-- **Multiple Cameras:** In **Step 2**, choose `Active Camera Only`, `All Cameras in Scene` (renders each camera to its own image/MP4), or `Specific Camera (by Name)` and enter the camera name (if mistyped or missing, Step 4 lists all cameras found in your scene).
-- **Custom Frame Ranges:** Leave `use_scene_frame_range` checked to use the frame/range saved inside your `.blend`, or uncheck it to render specific frames.
+- **Multiple Cameras:** In **Step 2**, choose `Active Camera Only`, `All Cameras in Scene` (renders each camera to its own image/MP4), or `Specific Camera (by Name)` to reveal the `Camera Name` box (if mistyped or missing, Step 4 lists all cameras found in your scene).
+- **Custom Frame / Range:** Leave **Use frame / range saved inside .blend** checked to render your scene's saved frame or animation range, or uncheck it to reveal the single frame / start & end frame inputs.
 - **For Maya Students (Future Workaround):** Autodesk Maya cannot run directly on free Colab due to licensing, so Maya students can export scenes via **USD / Alembic / FBX** into Blender to render with Cycles on Colab.
